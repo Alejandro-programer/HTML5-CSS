@@ -4,9 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Treino</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif
+        }
+
+        button {
+            height: 35px;
+            border-radius: 7px;
+            border: 2px solid black;
+            transition: 1s ease;
+        }
+
+        button:hover {
+            transform: scale(0.9);
+            transition: 1s ease;
+        }
+
+        a {
+            padding: 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2 ease;
+        }
+
+        a::before {
+            content: '->';
+        }
+
+        a::after {
+            content: '<-';
+        }
+
+        a:hover {
+            color: red;
+            transform: scale(0.8);
+        }
+
+        iframe {
+            width: 300px;
+            border: 2px solid black;
+            border-radius: 15px;
+        }
+    </style>
 </head>
 <body>
     <h1>Treino de iframes</h1>
-    <nav></nav>
+    
+    <nav>
+        <button><a href="Paginas/Pagina_1.html" target="frame">Pagina_1</a></button>
+        <button><a href="Paginas/Pagina_2.html" target="frame">Pagina_2</a></button>
+        <button><a href="Paginas/Pagina_3.html" target="frame">Pagina_3</a></button>
+    </nav>
+    
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, deserunt? Vero corrupti mollitia earum praesentium rem nulla! Nam voluptatem, sapiente aperiam incidunt voluptas iusto quam, quaerat itaque recusandae, magni exercitationem?</p>
+    <p>Selecione as peginas acima &#9757</p>
+    <iframe srcdoc="<p>Clike no botao para exibir o site" name="frame" frameborder="0">
+        <p>Seu navegador nao e compativel</p>
+    </iframe>
 </body>
 </html>
