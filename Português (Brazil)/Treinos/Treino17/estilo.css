@@ -1,0 +1,96 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root { /* Fontes */
+    --fonte-principal: 'Poppins', Arial, sans-serif;
+}
+
+:root { /* Cores do Corpo */
+    --cor-corpo-1: #20252B;
+    --cor-corpo-2: #353942;
+    --cor-corpo-3: #4B4F58;
+    --cor-corpo-5: #AEB5BD;
+    --cor-corpo-4: #6D737F;
+    --cor-corpo-6: #D0D3DB;
+    --cor-corpo-7: #DEE2E5;
+    --cor-corpo-8: #E8ECEF;
+    --cor-corpo-9: #F8F9FB;
+}
+
+:root { /* Cores do Formulário */
+    --cor-form-1: #FDEB01;
+    --cor-form-2: #FFDD00;
+    --cor-form-3: #FFCF00;
+    --cor-form-4: #FFC400;
+    --cor-form-5: #FFB603;
+    --cor-form-6: #FDAB01;
+    --cor-form-7: #FEA200;
+    --cor-form-8: #FF8700;
+    --cor-form-9: #FB7C01;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+p {
+    padding: 5px;
+}
+
+input {
+    padding: 5px;
+    margin: 5px;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom, var(--cor-corpo-1), var(--cor-corpo-2), var(--cor-corpo-3), var(--cor-corpo-4), var(--cor-corpo-5), var(--cor-corpo-6), var(--cor-corpo-7), var(--cor-corpo-8), var(--cor-corpo-9));
+}
+
+main {
+    border: 2px solid black;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 30px;
+    transition: transform 1s ease-in;
+    background-image: linear-gradient(to bottom, var(--cor-form-1), var(--cor-form-2), var(--cor-form-3), var(--cor-form-4), var(--cor-form-5), var(--cor-form-6), var(--cor-form-7), var(--cor-form-8), var(--cor-form-9));
+
+}
+
+main>h1 {
+    padding: 15px;
+    transition: transform .5s ease-in;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}
+
+p#botoes > input {
+    padding: 10px 20px;
+    transition: transform .3s ease-in;
+
+    &:hover {
+        cursor: pointer;
+        background-color: lightgray;
+        transform: scale(.9);
+        
+    }
+
+    &:active {
+        cursor: none;
+        transform: scale(.8);
+    }
+}
